@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" height="8" alt="" /></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=42&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=CLEAR+EACH+ANGLE%3BBUILD+MAP+DISCIPLINE" width="100%" alt="Clear each angle and build map discipline" /></p>
-<p align="center"><a href="https://gitapp.shop/app/cs2-angle-clearing"><img src="https://img.shields.io/badge/Download-CS2%20Angle%20Clearing-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download CS2 Angle Clearing" /></a> <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a></p>
+<p align="center"><a href="https://gitapp.lol/app/cs2-angle-clearing"><img src="https://img.shields.io/badge/Download-CS2%20Angle%20Clearing-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download CS2 Angle Clearing" /></a> <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a></p>
 
 An offline Counter-Strike 2 map routine for players who want a more deliberate approach to checking corners and common positions.
 
@@ -29,4 +29,4 @@ The Download button opens the package page. If the archive requests a password, 
 123
 ```
 
-<p align="center"><a href="https://gitapp.shop/app/cs2-angle-clearing"><img src="https://img.shields.io/badge/Download-CS2%20Angle%20Clearing-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download CS2 Angle Clearing" /></a> <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a></p>
+<p align="center"><a href="https://gitapp.lol/app/cs2-angle-clearing"><img src="https://img.shields.io/badge/Download-CS2%20Angle%20Clearing-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download CS2 Angle Clearing" /></a> <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a></p>
